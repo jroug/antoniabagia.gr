@@ -1,0 +1,3 @@
+# Keep the development site out of the GitHub Pages build.
+exclude:
+  - newsite
