@@ -78,3 +78,11 @@
 [data-theme="botanical"] .statement,[data-theme="botanical"] .invitation{background:var(--sand);color:var(--ink)}
 [data-theme="botanical"] .statement em,[data-theme="botanical"] .invitation em,[data-theme="botanical"] .invitation .eyebrow{color:var(--sage)}
 [data-theme="botanical"] .hero-image:before{background:#bad5a733;border-color:#a1bb91}
+
+/* Warm brown typography throughout the green-and-peach palette. */
+:root[data-theme="botanical"]{--sage:#756357}
+[data-theme="botanical"] .button,[data-theme="botanical"] .button.light{background:var(--sand);color:var(--ink)}
+[data-theme="botanical"] .button:hover,[data-theme="botanical"] .button.light:hover{background:#f4ceb0;color:var(--ink)}
+[data-theme="botanical"] .layout-switch a[aria-current="page"]{background:var(--sand);color:var(--ink)}
+[data-theme="botanical"] .palette-check{color:var(--ink)}
+[data-theme="botanical"] .skip{background:var(--sand);color:var(--ink)}
