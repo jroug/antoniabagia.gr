@@ -101,3 +101,20 @@
 .services.section>.wrap{border-top:1px solid var(--line);padding-top:55px}
 .invitation .button.light{border:1px solid var(--line)}
 @media(max-width:760px){.invite-inner{padding-top:30px}.services.section>.wrap{padding-top:35px}.invitation{padding-bottom:40px}}
+
+/* Soft tints of the text color keep the bands visible without strong contrast. */
+:root{--band:#edf0e5}
+:root[data-theme="sage"]{--band:#e5ebe0}
+:root[data-theme="rose"]{--band:#f0e5e5}
+:root[data-theme="botanical"]{--band:#eee6df}
+.statement,.invitation,.services{background:var(--band)}
+[data-theme="botanical"] .statement{background:var(--band)}
+.statement{padding:35px 6%}
+.statement-inner{border:0;padding:12px 20px}
+[data-theme="botanical"] .statement-inner{border:0}
+.invitation{padding-block:50px}
+.invite-inner{border:0;padding-top:0}
+.services.section{padding-top:75px}
+.services.section>.wrap{border:0;padding-top:0}
+.service-mark{box-shadow:13px 0 0 -1px var(--band),14px 0 0 0 var(--sage)}
+@media(max-width:760px){.statement{padding-block:28px}.statement-inner{padding:5px 0}.invitation{padding-block:35px}.invite-inner,.services.section>.wrap{padding-top:0}.services.section{padding-top:55px}}
