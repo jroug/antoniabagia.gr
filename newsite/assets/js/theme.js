@@ -1,9 +1,11 @@
-// Apply the saved theme before the page paints. Light is the default.
+// Restore one of the three light palettes before the first paint.
 (() => {
-  let theme = 'light';
+  const palettes = ['ivory', 'sage', 'rose'];
+  let palette = 'ivory';
   try {
-    if (localStorage.getItem('antonia-theme') === 'dark') theme = 'dark';
-  } catch (_) { /* Browsing without storage still supports theme switching. */ }
-  document.documentElement.dataset.theme = theme;
-  document.documentElement.style.colorScheme = theme === 'dark' ? 'dark' : 'only light';
+    const saved = localStorage.getItem('antonia-palette');
+    if (palettes.includes(saved)) palette = saved;
+  } catch (_) { /* The default also works when storage is unavailable. */ }
+  document.documentElement.dataset.theme = palette;
+  document.documentElement.style.colorScheme = 'only light';
 })();
