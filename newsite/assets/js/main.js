@@ -35,3 +35,24 @@ window.addEventListener('hashchange', openLinkedSection);
 document.querySelectorAll('[data-year]').forEach((item) => {
   item.textContent = String(new Date().getFullYear());
 });
+
+const themeButton = document.querySelector('.theme-toggle');
+if (themeButton) {
+  const updateThemeButton = () => {
+    const dark = document.documentElement.dataset.theme === 'dark';
+    themeButton.setAttribute('aria-pressed', String(dark));
+    themeButton.querySelector('[data-theme-label]').textContent = dark ? 'Φωτεινό' : 'Σκούρο';
+    themeButton.querySelector('[data-theme-icon]').textContent = dark ? '☀' : '☾';
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#14241e' : '#fcf7e9';
+    document.querySelector('meta[name="color-scheme"]').content = dark ? 'dark' : 'only light';
+  };
+  themeButton.hidden = false;
+  updateThemeButton();
+  themeButton.addEventListener('click', () => {
+    const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.style.colorScheme = theme === 'dark' ? 'dark' : 'only light';
+    try { localStorage.setItem('antonia-theme', theme); } catch (_) {}
+    updateThemeButton();
+  });
+}

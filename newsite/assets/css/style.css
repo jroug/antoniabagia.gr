@@ -5,3 +5,21 @@
 @media(max-width:760px){.wrap{width:88%}.site-header{justify-content:space-between;padding:15px 5%;gap:15px}.brand-symbol{width:60px;height:57px}.identity strong{font-size:19px}.identity small{font-size:.65rem}.site-header nav{width:100%;flex-wrap:wrap;gap:5px 20px}.js .menu-toggle{display:flex;align-items:center;gap:10px;background:none;border:1px solid var(--line);padding:9px 12px;font-size:.875rem;color:var(--ink)}.js .site-header nav{display:none}.js .site-header nav.open{display:flex;flex-direction:column;align-items:stretch;border-top:1px solid var(--line);padding-top:10px}.site-header nav a{padding:10px}.site-header nav a[aria-current]{box-shadow:none;text-decoration:underline;text-underline-offset:6px}.hero,.split,.about-layout,.bio-layout,.contact-layout{grid-template-columns:1fr;gap:45px}.hero{padding-block:50px 65px}.hero h1{font-size:clamp(2.5rem,8vw,3.6rem)}.hero-image{margin:10px 12px}.hero-image>img{height:410px}.hero-image figcaption{right:-15px}.statement{gap:40px;padding:35px 8%}.statement p{text-align:left;font-size:1.15rem}.section{padding-block:70px}.portrait{max-width:420px}.about-layout .portrait{position:relative;top:0}.service-grid{gap:30px 22px}.service-card h3{font-size:1.1rem}.service-card .text-link{font-size:.875rem}.space-photo{height:380px}.invite-inner{display:block}.invitation .button{margin-top:25px}.site-footer{padding-inline:6%}.site-footer nav{gap:12px 20px}.page-heading{padding-block:50px 25px}.section-topless,.about-layout{padding-bottom:65px}.bio-layout aside{max-width:350px}.contact-photo img{height:400px}.phone{margin-bottom:35px}summary{font-size:1.05rem}.answer{padding-right:10px}}
 @media(max-width:380px){.identity strong{font-size:16px}.brand-symbol{width:48px;height:45px}.js .menu-toggle{padding:8px;font-size:.8rem}.service-grid{grid-template-columns:1fr}.statement .circles{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* The visitor controls the palette; the default remains the light brand theme. */
+:root[data-theme="dark"]{color-scheme:dark;--paper:#14241e;--ink:#f2f0e5;--sage:#b7c8b7;--moss:#243b30;--sand:#bda77f;--line:#647b69}
+.header-controls{display:flex;align-items:center;gap:10px;order:3;flex-shrink:0}
+.site-header>nav{order:2}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:8px 12px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:.875rem;cursor:pointer}
+.theme-toggle[hidden]{display:none}
+.theme-toggle:hover{background:var(--moss)}
+.theme-toggle [data-theme-icon]{font-size:1.3rem;line-height:1}
+[data-theme="dark"] .brand-symbol{mix-blend-mode:normal;background:#fcf7e9;border-radius:50%;overflow:hidden}
+[data-theme="dark"] .statement,[data-theme="dark"] .invitation{background:#0b3529;color:#f2f0e5}
+[data-theme="dark"] .button{background:#c9d8bd;color:#14241e}
+[data-theme="dark"] .button:hover{background:#e2eadb}
+[data-theme="dark"] .button.light{background:#f2f0e5;color:#14241e}
+[data-theme="dark"] .hero-image:before{background:#34503b44}
+[data-theme="dark"] :focus-visible{outline-color:#e0bb7e}
+@media(max-width:1400px) and (min-width:761px){.site-header{flex-wrap:wrap;justify-content:space-between}.site-header>nav{order:4;width:100%;justify-content:center}}
+@media(max-width:760px){.site-header{gap:12px}.header-controls{order:2;margin-left:auto}.site-header>nav{order:3}.theme-toggle{padding:8px 10px}.theme-toggle [data-theme-label]{display:none}}
