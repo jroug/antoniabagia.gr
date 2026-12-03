@@ -57,7 +57,7 @@
 @media(max-width:1100px){.alternative-services{grid-template-columns:180px minmax(0,1fr);gap:35px}.service-story{grid-template-columns:1fr;gap:25px}.service-story-heading h2{max-width:550px}.service-emblem{float:right;margin-left:20px;margin-bottom:10px}.service-story-heading{display:flow-root}}
 @media(max-width:760px){.alternative-heading{grid-template-columns:1fr;gap:25px;padding-top:50px}.alternative-services{grid-template-columns:1fr;gap:35px;padding-bottom:65px}.service-jump{position:static;display:grid;grid-template-columns:1fr 1fr;column-gap:20px}.service-jump .eyebrow{grid-column:1/-1;margin-bottom:5px}.service-jump a{font-size:.875rem}.service-story{padding-block:30px 40px}.layout-switch{margin-bottom:30px}.layout-switch a{padding:9px 12px}.service-emblem{transform:scale(.8);transform-origin:top right;width:95px;height:90px}}
 
-/* Three light palettes, with the original ivory palette as the default. */
+/* Light palettes, with the original ivory palette as the default. */
 :root[data-theme="sage"]{--paper:#f0f5ed;--ink:#243e30;--sage:#4f6956;--moss:#dce8d6;--sand:#e7e5cd;--line:#a4b69c}
 :root[data-theme="rose"]{--paper:#fcf1f0;--ink:#533b42;--sage:#775961;--moss:#eddddf;--sand:#f0dfce;--line:#c6a9af}
 .palette-picker{display:flex;align-items:center;gap:4px}
@@ -71,3 +71,10 @@
 .palette-check{display:none;position:absolute;font-size:17px;font-weight:700;color:#243e30;line-height:1}
 .palette-button[aria-pressed="true"] .palette-check{display:block}
 @media(max-width:760px){.header-controls{width:100%;margin-left:0;justify-content:space-between}.identity{max-width:100%}.palette-picker{gap:6px}}
+
+/* Palette inspired by the supplied green, peach and warm taupe identity. */
+:root[data-theme="botanical"]{--paper:#fcf7f4;--ink:#756357;--sage:#3e7045;--moss:#e3edd8;--sand:#ffe0cb;--line:#c8b7a9}
+[data-palette="botanical"] .palette-swatch{background:linear-gradient(135deg,#bad5a7 0%,#bad5a7 48%,#ffdcc2 52%,#ffdcc2 100%)}
+[data-theme="botanical"] .statement,[data-theme="botanical"] .invitation{background:var(--sand);color:var(--ink)}
+[data-theme="botanical"] .statement em,[data-theme="botanical"] .invitation em,[data-theme="botanical"] .invitation .eyebrow{color:var(--sage)}
+[data-theme="botanical"] .hero-image:before{background:#bad5a733;border-color:#a1bb91}

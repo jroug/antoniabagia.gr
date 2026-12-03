@@ -38,7 +38,7 @@ document.querySelectorAll('[data-year]').forEach((item) => {
 
 const palettePicker = document.querySelector('.palette-picker');
 if (palettePicker) {
-  const colors = {ivory: '#fcf7e9', sage: '#f0f5ed', rose: '#fcf1f0'};
+  const colors = {ivory: '#fcf7e9', sage: '#f0f5ed', rose: '#fcf1f0', botanical: '#fcf7f4'};
   const buttons = palettePicker.querySelectorAll('[data-palette]');
   const applyPalette = (palette) => {
     if (!Object.hasOwn(colors, palette)) return;

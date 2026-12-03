@@ -1,6 +1,6 @@
-// Restore one of the three light palettes before the first paint.
+// Restore a light palette before the first paint.
 (() => {
-  const palettes = ['ivory', 'sage', 'rose'];
+  const palettes = ['ivory', 'sage', 'rose', 'botanical'];
   let palette = 'ivory';
   try {
     const saved = localStorage.getItem('antonia-palette');
